@@ -1,0 +1,11 @@
+------------- Requirements --------------
+
+- Python 3.x
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+
+You can install all four at once:
+
+pip install pandas numpy scikit-learn joblib
