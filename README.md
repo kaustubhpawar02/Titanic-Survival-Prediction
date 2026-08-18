@@ -104,8 +104,72 @@ The model is evaluated using:
 Accuracy Score
 Confusion Matrix
 
-Accuracy: [Your Accuracy]
+Accuracy: [0.84]
 
 Confusion Matrix:
-[[TN FP]
- [FN TP]]
+[[177 12]
+ [29 44]]
+
+📦 Model Saving
+
+After training, the model is saved using Joblib:
+
+joblib.dump(model, "MarvellousTitanic.pkl")
+
+The saved model can later be loaded without training the model again.
+
+⚙️ Installation
+1. Clone the repository
+git clone https://github.com/kaustubhpawar02/Titanic-Survival-Prediction.git
+2. Open the project directory
+cd Titanic-Survival-Prediction
+3. Install the required libraries
+pip install -r requirements.txt
+
+▶️ How to Run
+Step 1: Train the Model
+
+Run:
+
+python TitanicLogisticRegression.py
+
+This will:
+
+Load the Titanic dataset
+Preprocess the data
+Split the dataset
+Train the Logistic Regression model
+Evaluate the model
+Generate MarvellousTitanic.pkl
+Step 2: Make Predictions
+
+Run:
+
+python TitanicPrediction.py
+
+The program will ask the user to enter passenger information and will display the predicted result.
+
+📁 Dataset
+
+The project uses a Titanic passenger dataset containing information about passengers and their survival status.
+
+Important features include:
+
+Passenger Class
+Age
+Sex
+SibSp
+Parch
+Fare
+Embarked
+
+Target variable:
+
+Survived
+
+👨‍💻 Author
+
+Kaustubh Anil Pawar
+
+B.E. Computer Engineering
+
